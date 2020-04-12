@@ -7,4 +7,4 @@
 2. Back-endとFront-endの連合Circuit Breaker
 ***
 * 구현을 위한 코드는 본 저장소( https://github.com/baekss/baekss.github.io )와 https://github.com/baekss/baekss-api.github.io 에서 획득할 수 있습니다.
-* 全てのコードはこのrepository( https://github.com/baekss/baekss.github.io )とhttps://github.com/baekss/baekss-api.github.ioにあります。
+* 全てのコードはこのrepository( https://github.com/baekss/baekss.github.io )とhttps://github.com/baekss/baekss-api.github.io にあります。
